@@ -1,0 +1,213 @@
+C:\Users\Admin\source\repos\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\Admin\source\repos\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\Admin\source\repos\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\Admin\source\repos\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\source\repos\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\Admin\source\repos\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\Admin\Desktop\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\Admin\Desktop\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\Admin\Desktop\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\Admin\Desktop\WinFormsApp9\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\User\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\User\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\User\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — копия\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — копия\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\Admin\Desktop\WinFormsApp9 —мега копия\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+E:\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.exe
+E:\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+E:\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+E:\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.dll
+E:\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.dll
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+E:\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\Adm\Desktop\WinFormsApp9 —мега копия(общий счет)\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\images\dice1.png
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\images\dice2.png
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\images\dice3.png
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\images\dice4.png
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\images\dice5.png
+C:\Users\User\Desktop\WinFormsApp9 —мега копия(общий счет)1 — копия\bin\Debug\net8.0-windows\images\dice6.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice1.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice2.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice3.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice4.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice5.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice6.png
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\User\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice1.png
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice2.png
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice3.png
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice4.png
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice5.png
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\images\dice6.png
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.exe
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.deps.json
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.runtimeconfig.json
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\bin\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Form1.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Form2.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Form4.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.HorseRacingForm.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.Properties.Resources.resources
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.AssemblyInfo.cs
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\refint\WinFormsApp9.dll
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.pdb
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\WinFormsApp9.genruntimeconfig.cache
+C:\Users\Admin\Desktop\WinFormsApp9 — ближняя к финалу\obj\Debug\net8.0-windows\ref\WinFormsApp9.dll
